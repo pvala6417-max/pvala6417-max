@@ -1,16 +1,29 @@
-## Hi there 👋
+ ## Hi 👋, I'm pvala6417-max
 
-<!--
-**pvala6417-max/pvala6417-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Full Stack Developer | MERN | Next.js  
+🏢 Working at Codespire, Surat  
 
-Here are some ideas to get you started:
+- 🔭 Currently working on **Next.js, GSAP & MERN projects**
+- 🌱 Learning **modern frontend animation & full-stack scalability**
+- 💬 Ask me about **React, Next.js, MongoDB, **
+- 📫 Reach me at: **your-email@gmail.com**
+- ⚡ Fun fact: *I animate pixels & caffeinate bugs* ☕🐞
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Tech Stack
+![My Skills](https://skillicons.dev/icons?i=html,css,js,react,express,mongodb,github,)
+
+---
+
+## 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pvala6417-max&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pvala6417-max&layout=compact&theme=radical)
+
+---
+
+## 🌐 Let's Connect
+- 💼 LinkedIn: https://linkedin.com/in/yourusername
+- 🌍 Portfolio: https://yourportfolio.com
+- 📧 Email: pvala6417@gmail.com 
